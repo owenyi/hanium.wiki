@@ -9,6 +9,7 @@
   * [[GET] 식재료상세]()
   * [[GET] 식재료검색]()
   * [[POST] 냉장고넣기]()
+  * [[POST] 장바구니넣기]()
 
 * RECIPE
   * [[GET] 레시피]()
@@ -16,6 +17,24 @@
   * [[GET] 추천레시피]()
   * [[POST] 레시피작성]()
   * [[GET] 레시피검색]()
+  * [[GET] rating]()
+  * [[POST] rating]()
+  * [[POST] 레시피에서장바구니]()
 
 * REFRIGERATOR
   * [[GET] 냉장고]()
+  * [[GET] 임박식재료]()
+* BASKET
+  * [[GET] 장바구니]()
+  * [[POST] 장바구니에서냉장고]()
+
+* CRAWLING
+  * [[GET] SSG]()
+
+* IOT
+  * [[GET] 온습도]()
+  * [[GET] 냉장고내부]()
+
+* CHATBOT
+  * [[GET] 챗봇]()
+
