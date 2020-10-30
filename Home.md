@@ -12,29 +12,29 @@
   * [[POST] 장바구니넣기](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-장바구니넣기)
 
 * RECIPE
-  * [[GET] 레시피]()
-  * [[GET] 레시피상세]()
-  * [[GET] 추천레시피]()
-  * [[POST] 레시피작성]()
-  * [[GET] 레시피검색]()
-  * [[GET] rating]()
-  * [[POST] rating]()
-  * [[POST] 레시피에서장바구니]()
+  * [[GET] 레시피](https://github.com/owenyi/hanium/wiki/%5BGET%5D-레시피)
+  * [[GET] 레시피상세](https://github.com/owenyi/hanium/wiki/%5BGET%5D-레시피상세)
+  * [[GET] 추천레시피](https://github.com/owenyi/hanium/wiki/%5BGET%5D-추천레시피)
+  * [[POST] 레시피작성](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-레시피작성)
+  * [[GET] 레시피검색](https://github.com/owenyi/hanium/wiki/%5BGET%5D-레시피검색)
+  * [[GET] rating](https://github.com/owenyi/hanium/wiki/%5BGET%5D-rating)
+  * [[POST] rating](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-rating)
+  * [[POST] 레시피에서장바구니](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-레시피에서장바구니)
 
 * REFRIGERATOR
-  * [[GET] 냉장고]()
-  * [[GET] 임박식재료]()
+  * [[GET] 냉장고](https://github.com/owenyi/hanium/wiki/%5BGET%5D-냉장고)
+  * [[GET] 임박식재료](https://github.com/owenyi/hanium/wiki/%5BGET%5D-임박식재료)
 * BASKET
-  * [[GET] 장바구니]()
-  * [[POST] 장바구니에서냉장고]()
+  * [[GET] 장바구니](https://github.com/owenyi/hanium/wiki/%5BGET%5D-장바구니)
+  * [[POST] 장바구니에서냉장고](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-장바구니에서냉장고)
 
 * CRAWLING
-  * [[GET] SSG]()
+  * [[GET] SSG](https://github.com/owenyi/hanium/wiki/%5BGET%5D-SSG)
 
 * IOT
-  * [[GET] 온습도]()
-  * [[GET] 냉장고내부]()
+  * [[GET] 온습도](https://github.com/owenyi/hanium/wiki/%5BGET%5D-온습도)
+  * [[GET] 냉장고내부](https://github.com/owenyi/hanium/wiki/%5BGET%5D-냉장고내부)
 
 * CHATBOT
-  * [[GET] 챗봇]()
+  * [[GET] 챗봇](https://github.com/owenyi/hanium/wiki/%5BGET%5D-챗봇)
 
