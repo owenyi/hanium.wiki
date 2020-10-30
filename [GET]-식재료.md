@@ -1,4 +1,5 @@
 **URL**
+
 /api/ingredients/getIngredients
 
 **RESPONSE**
