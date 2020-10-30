@@ -1,15 +1,15 @@
 **API docs**
 
 * USER
-  * [[POST] 회원가입]()
-  * [[POST] 로그인]()
+  * [[POST] 회원가입](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-회원가입)
+  * [[POST] 로그인](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-로그인)
 
 * INGREDIENTS
-  * [[GET] 식재료]()
-  * [[GET] 식재료상세]()
-  * [[GET] 식재료검색]()
-  * [[POST] 냉장고넣기]()
-  * [[POST] 장바구니넣기]()
+  * [[GET] 식재료](https://github.com/owenyi/hanium/wiki/%5BGET%5D-식재료)
+  * [[GET] 식재료상세](https://github.com/owenyi/hanium/wiki/%5BGET%5D-식재료상세)
+  * [[GET] 식재료검색](https://github.com/owenyi/hanium/wiki/%5BGET%5D-식재료검색)
+  * [[POST] 냉장고넣기](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-냉장고넣기)
+  * [[POST] 장바구니넣기](https://github.com/owenyi/hanium/wiki/%5BPOST%5D-장바구니넣기)
 
 * RECIPE
   * [[GET] 레시피]()
