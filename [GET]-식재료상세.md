@@ -1,5 +1,6 @@
 **URL**
-/api/ingredients/getIngredients?idx=
+
+/api/ingredients/getIngredients?idx=2
 
 **RESPONSE**
 
